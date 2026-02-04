@@ -1,0 +1,26 @@
+merchant,txn_count,total_exposure,fraud_exposure,fraud_txn_count
+fraud_Kilback LLC,3521,315126.61,10362.75,38
+fraud_Bradtke PLC,2051,243705.81,10388.49,32
+fraud_Doyle Ltd,2065,242994.01,10680.76,34
+fraud_Hackett-Lueilwitz,2093,242382.19,6787.06,22
+fraud_Pacocha-O'Reilly,2068,241536.89,8901.79,29
+"fraud_Schumm, Bauch and Ondricka",2042,241196.37,8562.66,28
+fraud_Bauch-Raynor,2034,240775.88,8435.76,27
+fraud_Rau and Sons,2014,240178.05,12092.67,39
+"fraud_Lockman, West and Runte",2064,239769.1,9716.87,31
+fraud_Goodwin-Nitzsche,2054,239467.58,7283.75,23
+fraud_Murray-Smitham,2014,239363.34,10786.32,34
+fraud_McDermott-Weimann,2029,237333.06,10757.1,35
+"fraud_Casper, Hand and Zulauf",2045,236763.34,7794.97,25
+fraud_Deckow-O'Conner,2035,236598.97,8666.2,28
+fraud_Cole PLC,2019,236367.82,8539.49,28
+"fraud_Mosciski, Gislason and Mertz",1988,236185.24,9051.22,29
+"fraud_Osinski, Ledner and Leuschke",2034,236184.57,8156.17,26
+fraud_DuBuque LLC,2000,236153.74,8381.58,27
+fraud_Hudson-Ratke,2009,236064.22,12294.47,39
+fraud_Kiehn-Emmerich,2015,235928.72,10670.49,34
+"fraud_Goldner, Kovacek and Abbott",2002,235599.47,8992.89,29
+"fraud_Schoen, Kuphal and Nitzsche",2006,234794.02,8026.17,25
+fraud_Vandervort-Funk,1979,234550.37,12206.12,38
+fraud_Lockman Ltd,2019,234152.2,7977.9,26
+fraud_Schamberger-O'Keefe,1998,234142.43,7249.48,23
